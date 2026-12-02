@@ -16,43 +16,33 @@
 
 # Hi, I'm Nicholas 👋
 
-**Independent product & AI engineer.** I take ideas from zero to shipped — solo, end to end: web apps, AI agents, trading systems, even a book. I build fast with AI-assisted engineering, and I build in the open.
+**Web developer in Chino Hills, CA.** I design, build and run websites, web apps and AI tools for small businesses and realtors across Orange County and the Inland Empire. One person does the whole job, so nothing gets lost between people.
 
-🌐 **[nicholasnyaung.com](https://nicholasnyaung.com)** · ✉️ nyaungnicholas@gmail.com
+🌐 **[nicholasnyaung.com](https://nicholasnyaung.com)** · ✉️ nyaungnicholas@gmail.com · 📍 Chino Hills, CA
 
 ---
 
 ### 🛠️ Selected work
 
-**Growth & go-to-market**
-- 🎯 **[ScoutNet](https://github.com/nyaungnicholas-wq/scoutnet)** — an AI lead-gen agent: finds local businesses whose marketing is quietly costing them customers, scores each on transparent evidence, and drafts an honest cold email sent from your own domain. Zero-config local run, one-click deploy. *Next.js 16 · Drizzle · Postgres.*
-- 📥 **[LeadNet](https://github.com/nyaungnicholas-wq/leadnet)** · 📤 **[ReachNet](https://github.com/nyaungnicholas-wq/reachnet)** · 🔗 **[GrowNet](https://github.com/nyaungnicholas-wq/grownet)** — inbound capture, outbound email, and the unified platform that merges both onto one contact spine. *Next.js · Drizzle · PGlite.*
+- 🏡 **[Shanty Real Estate](https://shanty-realestate.com)**: live site for a probate and trust realtor serving LA and Orange County, with a lead funnel, an AI probate assistant and a motion homepage. *Next.js 16 · Framer Motion · Three.js*
+- 🎓 **[DreamCollege.ai rebuild](https://dreamcollege.vercel.app)**: 27-page site rebuild for an EdTech client in the client's own brand, with an interactive demo (live preview). *HTML · GSAP · WebGL*
+- 🏘️ **[Lotline](https://lotline-nine.vercel.app)**: property-intelligence web app for real estate agents: comps, tax, remodel estimates and live listings. *Next.js · TypeScript*
+- 🧾 **[1042-S Organizer](https://nicholasnyaung.com/work-1042s-organizer.html)**: paid client tool that splits a multi-recipient IRS 1042-S PDF into one clean file per recipient. *Acrobat JavaScript*
+- ⚖️ **[TaxLens](https://n1ch0las-taxlens.hf.space)**: cross-border tax Q&A that answers only from a cited knowledge base. *TypeScript · Docker*
+- 💸 **[CreatorLedger](https://nyaungnicholas-wq.github.io/creatorledger/)**: free tax and true-profit calculator for creators ([source](https://github.com/nyaungnicholas-wq/creatorledger)).
+- 📊 **[SignalDeck](https://nicholasnyaung.com/work-markets-research.html)**: market research that pre-registers its forecasts and publishes the negative results. *Go*
 
-**Products & tools**
-- 🗂️ **[Throughline](https://github.com/nyaungnicholas-wq/throughline)** — multi-tenant work manager built around delegation: assign, track, approve. Kanban / Table / Calendar / Gantt, plus AI board generation. *Next.js 16 · Drizzle.*
-- 🛰️ **[Mission Control](https://github.com/nyaungnicholas-wq/mission-control)** — local command center for a whole fleet of projects: health probes (git / uptime / build / cron), live telemetry, and read-only auditing agents that hunt bugs and security issues. *Next.js · Node daemon · SQLite · SSE.*
-- 💸 **[CreatorLedger](https://nyaungnicholas-wq.github.io/creatorledger/)** — free tax & true-profit calculator for creators across YouTube, Twitch, Patreon and TikTok.
-- 🧾 **[1042-S Organizer](https://github.com/nyaungnicholas-wq/1042s-organizer)** — Acrobat JavaScript that splits a multi-recipient IRS Form 1042-S PDF by recipient, reorders interleaved instruction pages, self-verifies, and writes one clean PDF per person.
+### 🔓 Open source
 
-**Systems & markets**
-- ⚡ **[TickStream](https://github.com/nyaungnicholas-wq/tickstream)** — consolidated crypto order book in Go: Coinbase + Kraken L2 feeds merged into one BBO, wait-free read path, honestly measured apply latency.
-- 📈 **[Futures Trader](https://github.com/nyaungnicholas-wq/futures-trader)** — backtested NQ strategy research, trend + mean-reversion sleeves, validated across market regimes. *Python. Research only — no live trading.*
-
-**Sites**
-- 🏡 **[Shanty Real Estate](https://shanty-realestate.com)** — live in production for a working agent. Motion-heavy *Next.js 16 · Framer Motion · Lenis.*
-- 🎨 **[nyaung-studio](https://nicholasnyaung.com)** — my studio site. Custom WebGL/GLSL shader, *Three.js · GSAP.*
-
----
-
-### ⚙️ How I work
-Idea → deployed product, solo, at studio speed. I care about shipping real things people can click, honest scope, and claims I can back with evidence.
+- ⚡ **[TickStream](https://github.com/nyaungnicholas-wq/tickstream)**: consolidated crypto order book in Go. Coinbase and Kraken L2 feeds merged into one best bid/offer, wait-free reads, 7.4 µs median apply latency.
+- 🎬 **[AE Roto Template](https://github.com/nyaungnicholas-wq/ae-roto-template)**: one-click Roto Brush 2 project template for After Effects 2026, with a mock-DOM test harness.
 
 ### 🧰 Stack
-`TypeScript` `Next.js / React` `Go` `Python` `Node` `Tailwind` `Postgres` `Drizzle` `Vercel`
+`HTML/CSS` `JavaScript` `TypeScript` `Next.js / React` `Three.js / GSAP` `Python` `Go` `Vercel`
+
+*Open to website and web app projects in Orange County and the Inland Empire, and to internships. Reach me at nyaungnicholas@gmail.com.*
 
 ---
-
-*Currently open to opportunities — reach me at nyaungnicholas@gmail.com.*
 
 <details>
 <summary>How the art at the top is made</summary>
