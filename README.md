@@ -22,20 +22,23 @@
 
 ---
 
-### 🛠️ Selected work
+### ⭐ Featured projects
+
+*Open source. If one is useful to you, a star helps others find it.*
+
+- ⚡ **[TickStream](https://github.com/nyaungnicholas-wq/tickstream)**: consolidated crypto order book in Go. Coinbase and Kraken L2 feeds merged into one best bid/offer, wait-free reads, 7.4 µs median apply latency.
+- 🏘️ **[Lotline](https://github.com/nyaungnicholas-wq/lotline)**: property-intelligence web app for real estate agents: comps, tax, remodel estimates and live listings. [Live](https://lotline-nine.vercel.app) · *Next.js · TypeScript*
+- ⚖️ **[TaxLens](https://github.com/nyaungnicholas-wq/intl-taxes)**: cross-border tax Q&A that answers only from a cited knowledge base. [Live](https://n1ch0las-taxlens.hf.space) · *TypeScript · Docker*
+- 🌐 **[Nyaung Studio](https://github.com/nyaungnicholas-wq/nyaung-studio)**: Three.js portfolio template, the code behind [nicholasnyaung.com](https://nicholasnyaung.com).
+- 💸 **[CreatorLedger](https://github.com/nyaungnicholas-wq/creatorledger)**: free tax and true-profit calculator for creators. [Live](https://nyaungnicholas-wq.github.io/creatorledger/)
+- 🎬 **[AE Roto Template](https://github.com/nyaungnicholas-wq/ae-roto-template)**: one-click Roto Brush 2 project template for After Effects 2026, with a mock-DOM test harness.
+
+### 🛠️ Client work
 
 - 🏡 **[Shanty Real Estate](https://shanty-realestate.com)**: live site for a probate and trust realtor serving LA and Orange County, with a lead funnel, an AI probate assistant and a motion homepage. *Next.js 16 · Framer Motion · Three.js*
 - 🎓 **[DreamCollege.ai rebuild](https://dreamcollege.vercel.app)**: 27-page site rebuild for an EdTech client in the client's own brand, with an interactive demo (live preview). *HTML · GSAP · WebGL*
-- 🏘️ **[Lotline](https://lotline-nine.vercel.app)**: property-intelligence web app for real estate agents: comps, tax, remodel estimates and live listings. *Next.js · TypeScript*
 - 🧾 **[1042-S Organizer](https://nicholasnyaung.com/work-1042s-organizer.html)**: paid client tool that splits a multi-recipient IRS 1042-S PDF into one clean file per recipient. *Acrobat JavaScript*
-- ⚖️ **[TaxLens](https://n1ch0las-taxlens.hf.space)**: cross-border tax Q&A that answers only from a cited knowledge base. *TypeScript · Docker*
-- 💸 **[CreatorLedger](https://nyaungnicholas-wq.github.io/creatorledger/)**: free tax and true-profit calculator for creators ([source](https://github.com/nyaungnicholas-wq/creatorledger)).
 - 📊 **[SignalDeck](https://nicholasnyaung.com/work-markets-research.html)**: market research that pre-registers its forecasts and publishes the negative results. *Go*
-
-### 🔓 Open source
-
-- ⚡ **[TickStream](https://github.com/nyaungnicholas-wq/tickstream)**: consolidated crypto order book in Go. Coinbase and Kraken L2 feeds merged into one best bid/offer, wait-free reads, 7.4 µs median apply latency.
-- 🎬 **[AE Roto Template](https://github.com/nyaungnicholas-wq/ae-roto-template)**: one-click Roto Brush 2 project template for After Effects 2026, with a mock-DOM test harness.
 
 ### 🧰 Stack
 `HTML/CSS` `JavaScript` `TypeScript` `Next.js / React` `Three.js / GSAP` `Python` `Go` `Vercel`
