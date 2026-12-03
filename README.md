@@ -28,7 +28,7 @@
 
 - ⚡ **[TickStream](https://github.com/nyaungnicholas-wq/tickstream)**: consolidated crypto order book in Go. Coinbase and Kraken L2 feeds merged into one best bid/offer, wait-free reads, 7.4 µs median apply latency.
 - 🏘️ **[Lotline](https://github.com/nyaungnicholas-wq/lotline)**: property-intelligence web app for real estate agents: comps, tax, remodel estimates and live listings. [Live](https://lotline-nine.vercel.app) · *Next.js · TypeScript*
-- ⚖️ **[TaxLens](https://github.com/nyaungnicholas-wq/intl-taxes)**: cross-border tax Q&A that answers only from a cited knowledge base. [Live](https://n1ch0las-taxlens.hf.space) · *TypeScript · Docker*
+- ⚖️ **[TaxLens](https://github.com/nyaungnicholas-wq/intl-taxes)**: cross-border tax Q&A that answers only from a cited knowledge base. *TypeScript · Docker*
 - 🌐 **[Nyaung Studio](https://github.com/nyaungnicholas-wq/nyaung-studio)**: Three.js portfolio template, the code behind [nicholasnyaung.com](https://nicholasnyaung.com).
 - 💸 **[CreatorLedger](https://github.com/nyaungnicholas-wq/creatorledger)**: free tax and true-profit calculator for creators. [Live](https://nyaungnicholas-wq.github.io/creatorledger/)
 - 🎬 **[AE Roto Template](https://github.com/nyaungnicholas-wq/ae-roto-template)**: one-click Roto Brush 2 project template for After Effects 2026, with a mock-DOM test harness.
