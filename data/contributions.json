@@ -1,9 +1,9 @@
 {
   "username": "nyaungnicholas-wq",
-  "generated_at": "2026-12-12T22:18:00.655025+00:00",
-  "total": 2508,
-  "current_streak": 135,
-  "longest_streak": 135,
+  "generated_at": "2026-12-13T21:45:07.888248+00:00",
+  "total": 2511,
+  "current_streak": 137,
+  "longest_streak": 137,
   "best_day": {
     "date": "2026-10-02",
     "count": 134,
@@ -22,44 +22,9 @@
     "2026-09": 560,
     "2026-10": 479,
     "2026-11": 286,
-    "2026-12": 328
+    "2026-12": 331
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1872,13 +1837,18 @@
     },
     {
       "date": "2026-12-11",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-12-12",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "level": 1
     }
   ]
 }
