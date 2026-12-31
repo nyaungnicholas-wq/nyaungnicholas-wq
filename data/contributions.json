@@ -1,9 +1,9 @@
 {
   "username": "nyaungnicholas-wq",
-  "generated_at": "2026-12-30T14:26:10.306588+00:00",
-  "total": 2650,
-  "current_streak": 153,
-  "longest_streak": 153,
+  "generated_at": "2026-12-31T14:38:14.623203+00:00",
+  "total": 2652,
+  "current_streak": 154,
+  "longest_streak": 154,
   "best_day": {
     "date": "2026-10-02",
     "count": 134,
@@ -22,7 +22,7 @@
     "2026-09": 560,
     "2026-10": 479,
     "2026-11": 286,
-    "2026-12": 470
+    "2026-12": 472
   },
   "days": [
     {
@@ -1862,6 +1862,11 @@
     },
     {
       "date": "2026-12-30",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-31",
       "count": 0,
       "level": 0
     }
